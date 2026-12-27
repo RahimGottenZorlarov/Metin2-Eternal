@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>METIN2 ETERNAL — 3D Multiplayer ARPG</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/sw.js').catch(() => {});
+    }
+  </script>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="game-canvas"></canvas>
+  <div id="world-overlay"></div>
+  <div id="damage-layer"></div>
+  <div id="banner-toast" class="hidden"></div>
+
+  <!-- =================================================================== -->
+  <!-- ACCOUNT LOGIN / REGISTER + CHARACTER SELECTION SCREEN                -->
+  <!-- =================================================================== -->
+  <div id="login-screen">
+    <div class="login-card">
+      <div class="game-logo">
+        <span class="logo-sub">EASTERN FANTASY 3D MMORPG</span>
+        <h1>METIN2 <span>ETERNAL</span></h1>
+        <p class="logo-edition">Çok Oyunculu Hesap Sistemi &bull; 1. Köy &amp; Metin Taşları</p>
+      </div>
+
+      <!-- STEP 1: ACCOUNT LOGIN / REGISTER -->
+      <div id="auth-panel">
+        <div class="auth-tabs">
+          <button class="auth-tab active" id="tab-login" data-mode="login">Giriş Yap</button>
+          <button class="auth-tab" id="tab-register" data-mode="register">Hesap Oluştur (Kayıt Ol)</button>
+        </div>
+
+        <div class="login-row">
+          <label>Kullanıcı Adı</label>
+          <input id="auth-user" type="text" maxlength="20" placeholder="Örn: EjderhaKral" autocomplete="username" />
+        </div>
+        <div class="login-row">
+          <label>Şifre</label>
+          <input id="auth-pass" type="password" maxlength="32" placeholder="En az 4 karakter" autocomplete="current-password" />
+        </div>
+        <div id="auth-error" class="auth-error hidden"></div>
+
+        <div class="login-footer">
+          <div id="net-status" class="net-pill">3D Modeller Yükleniyor...</div>
+          <button id="btn-auth-submit" class="btn-gold-lg">GİRİŞ YAP</button>
+        </div>
+      </div>
+
+      <!-- STEP 2: CHARACTER SELECT / CREATE (After Account Login) -->
+      <div id="char-panel" class="hidden">
+        <div class="acct-bar">
+          <span>Hesap: <b id="acct-username"></b></span>
+          <button id="btn-logout" class="btn-sm">Çıkış Yap</button>
+        </div>
+
+        <div id="saved-char-card" class="saved-char-card hidden"></div>
+
+        <div id="new-char-fields">
+          <div class="login-row">
+            <label>Karakter Adı</label>
+            <input id="inp-name" type="text" maxlength="18" placeholder="Örn: EjderhaAvcısı" value="Kahraman" />
+          </div>
+
+          <div class="login-row">
+            <label>Krallık / Üs Seçimi <small id="empire-lock-note" style="color:#fbbf24;font-weight:600">(Kalıcı — 1 kez seçilir!)</small></label>
+            <div class="empire-grid empire-grid-2" id="empire-grid">
+              <button class="empire-btn active" data-empire="shinsoo" style="--ec:#e63946">🔴 Kırmızı Krallık<small>Ejderha Köyü Üssü</small></button>
+              <button class="empire-btn" data-empire="jinno" style="--ec:#3b82f6">🔵 Mavi Krallık<small>Mavi Kale Üssü</small></button>
+            </div>
+          </div>
+
+          <div class="login-row">
+            <label>Sınıf Seçimi</label>
+            <div class="class-grid" id="class-grid"></div>
+            <div id="class-desc" class="class-desc-box"></div>
+          </div>
+        </div>
+
+        <div class="login-footer">
+          <div id="net-status-2" class="net-pill">Sunucu Hazır</div>
+          <button id="btn-play" class="btn-gold-lg">DÜNYAYA GİR</button>
+        </div>
+      </div>
+
+      <div class="controls-hint">
+        <span><b>Sol Tık</b> Yere Git / Saldır / NPC</span>
+        <span><b>Sağ Tık Sürükle</b> 360° Kamera</span>
+        <span><b>WASD</b> Hareket</span>
+        <span><b>Space</b> Kılıç Kombo</span>
+        <span><b>Shift</b> Savunma</span>
+        <span><b>1-4</b> Yetenek</span>
+        <span><b>T</b> Şaman</span>
+        <span><b>H</b> At</span>
+        <span><b>C</b> POV Kamera</span>
+        <span><b>B</b> Ordu / Savaş</span>
+        <span><b>I / K</b> Menü</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULL-WORLD INTERACTIVE MAP MODAL ([M] Key — Shows BOTH Kingdoms, Battlefield & Armies!) -->
+  <div id="worldmap-overlay" class="modal-backdrop hidden" style="z-index:75">
+    <div class="modal-box" style="max-width:660px;width:92vw">
+      <div class="modal-header">
+        <span style="font-family:'Cinzel',serif;color:#f2cf7e;font-size:15px">🗺️ DÜNYA HARİTASI — KIRMIZI vs MAVİ KRALLIK</span>
+        <button id="worldmap-close" class="btn-sm">Kapat (M)</button>
+      </div>
+      <div class="modal-body" style="display:flex;flex-direction:column;align-items:center;gap:8px">
+        <canvas id="worldmap-canvas" width="580" height="580" style="width:min(540px,82vw);height:min(540px,82vw);border-radius:8px;border:2px solid #c99b42;cursor:crosshair;background:#161f18"></canvas>
+        <div id="worldmap-legend" style="font-size:11.5px;color:#d6d0c4;text-align:center;line-height:1.5">
+          🔴 <b>Kırmızı Krallık (0, 0)</b> &bull; 🔵 <b>Mavi Krallık (375, -375)</b> &bull; ⚔️ <b>Savaş Meydanı (188, -188)</b> &bull; 🟢 <b>Sen</b><br>
+          <small style="color:#4ade80">✨ Haritada herhangi bir yere tıkla → <b>2 dk'da bir ANINDA IŞINLAN!</b> (Beklemedeyken yürüyüş rotası çizer)</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PERMANENT ONE-TIME KINGDOM / BASE SELECTION MODAL (Red vs Blue Kingdom!) -->
+  <div id="kingdom-overlay" class="modal-backdrop hidden" style="z-index:80">
+    <div class="modal-box kingdom-box">
+      <div class="modal-header">
+        <span style="font-family:'Cinzel',serif;color:#f2cf7e;font-size:16px">⚔️ KRALLIK VE ÜS SEÇİMİ</span>
+      </div>
+      <div class="modal-body">
+        <p style="font-size:12.5px;color:#e5dfd2;margin:0 0 12px;line-height:1.5;text-align:center">
+          Hangi krallığın üssünde başlayacağını seç. <b style="color:#fbbf24">Bu seçim kalıcıdır — bir kez seçtiğinde bu hesapla bir daha değiştirilemez!</b>
+        </p>
+        <div class="kingdom-cards">
+          <button id="pick-kingdom-red" class="kingdom-card k-red">
+            <div class="kc-badge">🔴 KIRMIZI KRALLIK</div>
+            <div class="kc-sub">Shinsoo İmparatorluğu</div>
+            <div class="kc-desc">Ejderha Köyü Üssü (Güney-Batı)<br>Kendi Demircisi, Satıcısı, Biyologu ve Savaşçı Hanı (Bar)</div>
+          </button>
+          <button id="pick-kingdom-blue" class="kingdom-card k-blue">
+            <div class="kc-badge">🔵 MAVİ KRALLIK</div>
+            <div class="kc-sub">Jinno İmparatorluğu</div>
+            <div class="kc-desc">Mavi Kale Köyü Üssü (Kuzey-Doğu)<br>Haritanın öbür ucundaki tam donanımlı kale, bar ve kasılma bölgesi</div>
+          </button>
+        </div>
+        <button id="btn-confirm-kingdom" class="btn-gold-lg" style="width:100%;margin-top:14px">SEÇİMİ ONAYLA VE KİLİTLE</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================================== -->
+  <!-- IN-GAME HUD (Ornate Dark-Iron & Antique-Gold Metin2 x Lost Ark UI)   -->
+  <!-- =================================================================== -->
+  <div id="hud" class="hidden">
+    <!-- Top-Left Player Crest + PvP Mode Toggle -->
+    <div class="player-plate">
+      <div class="lvl-badge" id="hud-lvl">1</div>
+      <div class="plate-info">
+        <div class="plate-name-row">
+          <span id="hud-name">Kahraman</span>
+          <span id="hud-cls" class="cls-tag">Savaşçı</span>
+          <button id="btn-pvp-toggle" class="pvp-pill" title="Köy dışında diğer oyuncularla PvP aç/kapat">BARIŞ</button>
+        </div>
+        <div class="plate-yang"><span id="ico-yang" class="inline-svg"></span><span id="hud-yang">800</span> Yang</div>
+      </div>
+    </div>
+
+    <!-- Top-Left Empire Army & Mutual War Control Dock -->
+    <div id="war-dock" class="war-dock">
+      <div class="war-counts">
+        <span class="wc-red">Shinsoo: <b id="war-cnt-shinsoo">0</b></span>
+        <span class="perf-sep">vs</span>
+        <span class="wc-blue">Jinno: <b id="war-cnt-jinno">0</b></span>
+      </div>
+      <div class="war-actions">
+        <button id="btn-army-modal" class="war-btn" title="Paralı Asker Kiralama (B)">[B] Ordu Kur</button>
+        <button id="btn-war-ready" class="war-btn war-start-btn" title="İki taraf da onay verince savaş başlar!">Savaş Onayı</button>
+      </div>
+      <div id="war-status-line" class="war-status">Onay: Kırmızı [—] • Mavi [—]</div>
+    </div>
+
+    <!-- Top-Center Target / Boss / Metin Bar -->
+    <div id="target-bar" class="hidden">
+      <div class="target-header">
+        <span id="target-lvl" class="target-lvl">Lv.1</span>
+        <span id="target-name">Yabani Köpek</span>
+        <span id="target-hp-text">130 / 130</span>
+      </div>
+      <div class="target-hp-track">
+        <div id="target-hp-fill"></div>
+      </div>
+      <div id="target-stagger-wrap" class="target-stagger-track hidden">
+        <div id="target-stagger-fill"></div>
+        <span class="stagger-lbl">KIRILMA (STAGGER)</span>
+      </div>
+      <button id="btn-target-trade" class="btn-sm hidden" style="margin-top:5px;width:100%;background:rgba(245,158,11,0.32);border-color:#f59e0b;color:#fde68a;font-weight:700;cursor:pointer">🤝 Ticaret Teklif Et</button>
+    </div>
+    <div id="trade-invite-banner" class="hidden" style="position:fixed;top:155px;left:50%;transform:translateX(-50%);z-index:9999;pointer-events:auto;background:rgba(15,20,30,0.97);border:2px solid #f59e0b;border-radius:10px;padding:12px 18px;display:flex;align-items:center;gap:12px;box-shadow:0 10px 34px rgba(0,0,0,0.85);color:#fff;font-size:14px;font-weight:600">
+      <span id="trade-invite-text">🤝 Ticaret isteği!</span>
+      <button id="btn-trade-accept" class="btn-sm" style="background:#16a34a;border-color:#22c55e;color:#fff">✅ Kabul Et</button>
+      <button id="btn-trade-decline" class="btn-sm" style="background:#dc2626;border-color:#ef4444;color:#fff">❌ Reddet</button>
+    </div>
+
+    <!-- Top-Right Minimap, Coordinates & Performance -->
+    <div class="top-right-dock">
+      <div class="perf-bar">
+        <span id="hud-fps">60 FPS</span>
+        <span class="perf-sep">|</span>
+        <span id="hud-online">1 Çevrimiçi</span>
+        <select id="gfx-preset" title="Çözünürlük ve Grafik Kalitesi">
+          <option value="high" selected>1080p Yüksek (MSAA)</option>
+          <option value="medium">1080p Orta</option>
+          <option value="low">720p Hızlı</option>
+        </select>
+        <button id="btn-world-map" title="Büyük Dünya Haritası (M)" class="shaman-audio-btn" style="color:#ffd97d;border-color:rgba(212,166,74,0.65);background:rgba(34,26,14,0.92)">🗺️ Harita (M)</button>
+        <button id="btn-shaman-mute" title="Şifa Şamanı Seslerini Aç/Kapat" class="shaman-audio-btn">Şaman Sesi: Açık</button>
+        <button id="btn-mute" title="Tüm Sesleri Aç/Kapat" class="icon-only-btn"></button>
+      </div>
+      <div class="minimap-wrap">
+        <canvas id="minimap-canvas" width="164" height="164"></canvas>
+        <div class="minimap-compass">K</div>
+        <div id="zone-label">Ejderha Köyü</div>
+        <div id="coord-label">500, 500</div>
+      </div>
+      <div id="quest-tracker">
+        <div class="qt-title">GÖREV TAKİBİ</div>
+        <div id="qt-body"></div>
+      </div>
+    </div>
+
+    <!-- Bottom-Left Multiplayer Chat -->
+    <div class="chat-panel">
+      <div id="chat-log"></div>
+      <div class="chat-input-row">
+        <input id="chat-input" type="text" maxlength="160" placeholder="Enter: Sohbet yaz..." />
+      </div>
+    </div>
+
+    <!-- Bottom-Center Ornate Metin2 x Lost Ark Action Dock -->
+    <div class="action-dock">
+      <div class="orb-wrap hp-orb" title="Can (HP)">
+        <div class="orb-liquid" id="hp-orb-fill"></div>
+        <div class="orb-gloss"></div>
+        <div class="orb-text">
+          <div id="hud-hp">320</div>
+          <small>HP</small>
+        </div>
+      </div>
+
+      <div class="center-deck">
+        <div class="buff-strip" id="buff-strip"></div>
+        <div class="skill-row">
+          <div id="skills-bar" class="skill-group"></div>
+          <div class="divider-v"></div>
+          <div class="util-group">
+            <button class="slot-btn" id="btn-dash" title="Olduğun Yerde Kılıç Saldırısı (Space) • Savunma: Shift Basılı Tut">
+              <span class="s-key">SPC</span>
+              <span class="s-svg" id="svg-dash"></span>
+              <div class="s-cd" id="cd-dash"></div>
+            </button>
+            <button class="slot-btn" id="btn-hp-pot" title="Kırmızı İksir — Süreli Can Dolumu (Q)">
+              <span class="s-key">Q</span>
+              <span class="s-svg" id="svg-hp-pot"></span>
+              <span class="s-qty" id="qty-hp-pot">0</span>
+              <div class="s-cd" id="cd-hp-pot"></div>
+            </button>
+            <button class="slot-btn" id="btn-mp-pot" title="Mavi İksir — Süreli SP Dolumu (E)">
+              <span class="s-key">E</span>
+              <span class="s-svg" id="svg-mp-pot"></span>
+              <span class="s-qty" id="qty-mp-pot">0</span>
+              <div class="s-cd" id="cd-mp-pot"></div>
+            </button>
+            <button class="slot-btn" id="btn-cape" title="Cesaret Pelerini (R)">
+              <span class="s-key">R</span>
+              <span class="s-svg" id="svg-cape"></span>
+              <span class="s-qty" id="qty-cape">0</span>
+            </button>
+            <button class="slot-btn" id="btn-mount" title="Asker At (H)">
+              <span class="s-key">H</span>
+              <span class="s-svg" id="svg-mount"></span>
+            </button>
+            <button class="slot-btn" id="btn-shaman" title="Şifa Şamanı Çağır / Gönder (T)">
+              <span class="s-key">T</span>
+              <span class="s-svg" id="svg-shaman"></span>
+              <div class="s-cd" id="cd-shaman"></div>
+            </button>
+          </div>
+          <div class="divider-v"></div>
+          <div class="menu-group">
+            <button class="mini-menu-btn" id="btn-open-inv" title="Envanter & Ekipman (I)"><span class="m-svg" id="svg-bag"></span><span>I</span></button>
+            <button class="mini-menu-btn" id="btn-open-char" title="Karakter & Statlar (K)"><span class="m-svg" id="svg-shield"></span><span>K</span><b id="stat-dot" class="hidden">!</b></button>
+            <button class="mini-menu-btn" id="btn-pickup" title="Yerden Topla (Z)"><span class="m-svg" id="svg-loot"></span><span>Z</span></button>
+          </div>
+        </div>
+
+        <div class="metin-exp-row">
+          <div class="exp-spheres" id="exp-spheres">
+            <div class="exp-sph"><div class="exp-sph-fill"></div></div>
+            <div class="exp-sph"><div class="exp-sph-fill"></div></div>
+            <div class="exp-sph"><div class="exp-sph-fill"></div></div>
+            <div class="exp-sph"><div class="exp-sph-fill"></div></div>
+          </div>
+          <div class="exp-bar-wrap">
+            <div id="exp-fill"></div>
+            <span id="exp-text">EXP: 0 / 120 (0%)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="orb-wrap mp-orb" title="Büyü Enerjisi (SP/MP)">
+        <div class="orb-liquid" id="mp-orb-fill"></div>
+        <div class="orb-gloss"></div>
+        <div class="orb-text">
+          <div id="hud-mp">180</div>
+          <small>SP</small>
+        </div>
+      </div>
+    </div>
+
+    <div id="npc-prompt" class="hidden"></div>
+    <div id="skill-tooltip" class="hidden"></div>
+
+    <div id="death-overlay" class="hidden">
+      <div class="death-card">
+        <h2>YENİLDİN</h2>
+        <p>Ejderha Köyü'nde tam güçle veya bulunduğun yerde yeniden doğabilirsin.</p>
+        <div class="death-btns">
+          <button id="btn-respawn-village" class="btn-gold-lg">Köyde Yeniden Doğ</button>
+          <button id="btn-respawn-here" class="btn-dark">Burada Kalk (%50 HP)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modals -->
+  <div id="modal-backdrop" class="hidden">
+    <div class="modal-window" id="modal-window">
+      <div class="modal-header">
+        <h3 id="modal-title">Panel</h3>
+        <button id="modal-close">✕</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="/js/game.js"></script>
+</body>
+</html>

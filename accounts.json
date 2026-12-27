@@ -1,0 +1,2029 @@
+{
+  "testsavasci1": {
+    "username": "TestSavasci1",
+    "salt": "3d28bfa679f85dbf2f921b2546e53227",
+    "hash": "8odTFfTLryajS8Ubcirqgv+cyz/s3fbwc+ss0zGHCW0=",
+    "createdAt": 1798223731.0324967,
+    "character": {
+      "name": "TestSavasci1",
+      "cls": "warrior",
+      "empire": "shinsoo",
+      "level": 13,
+      "exp": 779,
+      "yang": 706,
+      "statPoints": 17,
+      "stats": {
+        "vit": 13,
+        "int": 4,
+        "str": 14,
+        "dex": 7
+      },
+      "x": -13.19,
+      "z": -3.63,
+      "hp": 1251,
+      "maxHp": 1251,
+      "mp": 470,
+      "maxMp": 470,
+      "equip": {
+        "weapon": {
+          "uid": "it_8wcwix1l",
+          "id": "sword_0",
+          "qty": 1,
+          "plus": 2,
+          "bonuses": []
+        },
+        "armor": {
+          "uid": "it_g2mn61u3",
+          "id": "armor_0",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        "helm": null,
+        "shield": null,
+        "necklace": null,
+        "earring": null
+      },
+      "inventory": [
+        {
+          "uid": "it_nvef1n2a",
+          "id": "red_pot_s",
+          "qty": 17,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_u9b0whfu",
+          "id": "blue_pot_s",
+          "qty": 10,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_9505haeq",
+          "id": "bravery_cape",
+          "qty": 5,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_rbct9u3g",
+          "id": "blessing_scroll",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_pgcb13b1",
+          "id": "enchant_scroll",
+          "qty": 3,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_jegbiept",
+          "id": "wolf_claw",
+          "qty": 3,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_pgzma8a1",
+          "id": "sword_0",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_xsd603qy",
+          "id": "moon_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": [
+            {
+              "stat": "atk",
+              "label": "Saldırı Değeri",
+              "value": 19,
+              "suffix": ""
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 9,
+              "suffix": ""
+            }
+          ]
+        },
+        {
+          "uid": "it_jo1u1slj",
+          "id": "bear_gall",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_eb231c02",
+          "id": "blue_pot_m",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        }
+      ],
+      "questIdx": 0,
+      "questProgress": 5,
+      "questCompletedAll": false,
+      "weaponPlus": 2,
+      "id": "p9",
+      "account": "testsavasci1",
+      "rot": 2.04,
+      "anim": "idle",
+      "mounted": false,
+      "pvp": false,
+      "aura": null
+    },
+    "lockedEmpire": "shinsoo"
+  },
+  "domalthan": {
+    "username": "DomaltHan",
+    "salt": "d0dd8d3e0b738ebed78d50d59071fa7b",
+    "hash": "8zWItWRxB+MgilDd7gz9sTDGckDuw2XHWg2v0wkaOk8=",
+    "createdAt": 1798227975.2810626,
+    "character": {
+      "id": "p1",
+      "account": "domalthan",
+      "name": "RahimGottenZorlarv",
+      "cls": "warrior",
+      "empire": "jinno",
+      "level": 163,
+      "x": 3.6793793688975245,
+      "z": -333.9372897921084,
+      "rot": -3.03,
+      "hp": 0,
+      "maxHp": 151808,
+      "mp": 3770,
+      "maxMp": 3770,
+      "weaponPlus": 9,
+      "mounted": false,
+      "anim": "idle",
+      "aura": "aura_sword",
+      "exp": 257284727944388480000,
+      "yang": 19531772,
+      "statPoints": 0,
+      "stats": {
+        "vit": 122,
+        "int": 4,
+        "str": 298,
+        "dex": 81
+      },
+      "equip": {
+        "weapon": {
+          "uid": "it_gtahzb19",
+          "id": "void_blade",
+          "qty": 1,
+          "plus": 9,
+          "bonuses": [
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 436,
+              "suffix": ""
+            },
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 14,
+              "suffix": "%"
+            },
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 5,
+              "suffix": "%"
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 10,
+              "suffix": ""
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 14,
+              "suffix": "%"
+            }
+          ]
+        },
+        "armor": {
+          "uid": "it_zfym4cb8",
+          "id": "armor_4",
+          "qty": 1,
+          "plus": 8,
+          "bonuses": [
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 8,
+              "suffix": "%"
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 16,
+              "suffix": "%"
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 145,
+              "suffix": ""
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 15,
+              "suffix": ""
+            },
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 3,
+              "suffix": "%"
+            }
+          ]
+        },
+        "helm": {
+          "uid": "it_8u0zwa4v",
+          "id": "usta_savasci_kask",
+          "qty": 1,
+          "plus": 8,
+          "bonuses": [
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 19,
+              "suffix": "%"
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 311,
+              "suffix": ""
+            },
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 14,
+              "suffix": "%"
+            },
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 3,
+              "suffix": "%"
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 20,
+              "suffix": ""
+            }
+          ]
+        },
+        "shield": {
+          "uid": "it_37lzk9cr",
+          "id": "void_shield",
+          "qty": 1,
+          "plus": 9,
+          "bonuses": []
+        },
+        "necklace": {
+          "uid": "it_cziodla6",
+          "id": "ruh_kristali_kolye",
+          "qty": 1,
+          "plus": 7,
+          "bonuses": [
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 11,
+              "suffix": "%"
+            },
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 14,
+              "suffix": "%"
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 17,
+              "suffix": ""
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 128,
+              "suffix": ""
+            },
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 8,
+              "suffix": "%"
+            }
+          ]
+        },
+        "earring": {
+          "uid": "it_cg4ciqzh",
+          "id": "earring_1",
+          "qty": 1,
+          "plus": 7,
+          "bonuses": [
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 6,
+              "suffix": "%"
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 161,
+              "suffix": ""
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 7,
+              "suffix": "%"
+            },
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 11,
+              "suffix": "%"
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 17,
+              "suffix": ""
+            }
+          ]
+        },
+        "bracelet": {
+          "uid": "it_nou05ika",
+          "id": "cennetin_gozu_bilezik",
+          "qty": 1,
+          "plus": 9,
+          "bonuses": []
+        },
+        "boots": {
+          "uid": "it_gxuzcyfp",
+          "id": "kirin_ayakkabi",
+          "qty": 1,
+          "plus": 8,
+          "bonuses": [
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 5,
+              "suffix": "%"
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 288,
+              "suffix": ""
+            },
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 11,
+              "suffix": "%"
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 7,
+              "suffix": "%"
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 8,
+              "suffix": ""
+            }
+          ]
+        }
+      },
+      "inventory": [
+        {
+          "uid": "it_3wvdqx9h",
+          "id": "red_pot_s",
+          "qty": 84,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_3au0y0oa",
+          "id": "blue_pot_s",
+          "qty": 72,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_wwc8eite",
+          "id": "blue_pot_m",
+          "qty": 37,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_82wa7gx2",
+          "id": "red_pot_m",
+          "qty": 60,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_xiw6f7l8",
+          "id": "blessing_scroll",
+          "qty": 313,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_w62pkr89",
+          "id": "red_pot_l",
+          "qty": 15,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_jptvv9ip",
+          "id": "blue_pot_l",
+          "qty": 13,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_bsx4rfm0",
+          "id": "orc_tooth",
+          "qty": 166,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_qiojeof3",
+          "id": "dragon_blade",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_0zst5o32",
+          "id": "enchant_scroll",
+          "qty": 350,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_nv2br5z3",
+          "id": "poison_sword",
+          "qty": 1,
+          "plus": 7,
+          "bonuses": [
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 17,
+              "suffix": ""
+            },
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 8,
+              "suffix": "%"
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 352,
+              "suffix": ""
+            },
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 7,
+              "suffix": "%"
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 18,
+              "suffix": "%"
+            }
+          ]
+        },
+        {
+          "uid": "it_0w8leuk8",
+          "id": "yakut_kupe",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_adsn2byb",
+          "id": "dragon_blade",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_huge5nky",
+          "id": "altin_tas",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_ndp541u3",
+          "id": "anka_ayakkabi",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_fxvl3a2t",
+          "id": "ruh_kristali_kolye",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_hwlz2fiv",
+          "id": "titan_kalkan",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_sbf4ot5x",
+          "id": "runik_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_8txhjwfw",
+          "id": "usta_savasci_kask",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_k54feosp",
+          "id": "ejderha_tanrisi",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_56q77cma",
+          "id": "ruh_kristali_kolye",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_xdc76i85",
+          "id": "ruh_kristali_kolye",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_4d3qv2o7",
+          "id": "gumus_kupe",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_mgzj2uni",
+          "id": "aslan_agzi",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_m7tic48p",
+          "id": "triton_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_inqx4mis",
+          "id": "kirin_ayakkabi",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_6b51o1h2",
+          "id": "titan_kalkan",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_a9zxe33c",
+          "id": "cennetin_gozu_bilezik",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_ning1wxg",
+          "id": "ruh_kristali_bilezik",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_01ouxxho",
+          "id": "triton_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_41av9ao5",
+          "id": "runik_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_gu7e5tmt",
+          "id": "titan_kalkan",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_idykegi4",
+          "id": "ruh_kristali_kolye",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_ynxss5lt",
+          "id": "yakut_kupe",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_iuqh9476",
+          "id": "runik_sword",
+          "qty": 1,
+          "plus": 3,
+          "bonuses": []
+        },
+        {
+          "uid": "it_wpcm6isq",
+          "id": "ruh_kristali_kolye",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_x3btnlnk",
+          "id": "ruh_kristali_kolye",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_efhgmohu",
+          "id": "ruh_kristali_kolye",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_syjo7276",
+          "id": "ruh_kristali_kolye",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_h1pig7r8",
+          "id": "runik_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_bhqfcvsb",
+          "id": "ruh_kristali_kolye",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_48l48xr1",
+          "id": "ejderha_tanrisi",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_1l4qog4b",
+          "id": "triton_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_qmdbji0m",
+          "id": "ruh_kristali_bilezik",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_izhgjrt3",
+          "id": "muharebe",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_iy82rdut",
+          "id": "gumus_kupe",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_5kycs09f",
+          "id": "ruh_kristali_kolye",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_yw1g5j90",
+          "id": "ruh_kristali_kolye",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_951bacgp",
+          "id": "kirin_ayakkabi",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_0md3sm78",
+          "id": "altin_tas",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_rs2q3rga",
+          "id": "runik_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_sv1by668",
+          "id": "aslan_agzi",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_i2bdunzu",
+          "id": "ruh_kristali_kolye",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_sw3a3toi",
+          "id": "altin_kolye",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_5is9w1mr",
+          "id": "runik_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_iauvcr7o",
+          "id": "hayalet_maske",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_li8s0zqj",
+          "id": "ejderha_tanrisi",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_4e7bg7b3",
+          "id": "triton_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_fp6qufa0",
+          "id": "armor_4",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_x3326lo2",
+          "id": "mor_yakut_kolye",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_wr6fxq00",
+          "id": "runik_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_mfl9sazx",
+          "id": "muharebe",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_4h7pj1ab",
+          "id": "runik_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_o3ohaubv",
+          "id": "triton_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_4wc5nvup",
+          "id": "triton_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_b4ss27x4",
+          "id": "dragon_blade",
+          "qty": 1,
+          "plus": 5,
+          "bonuses": [
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 13,
+              "suffix": "%"
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 18,
+              "suffix": ""
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 431,
+              "suffix": ""
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 14,
+              "suffix": "%"
+            },
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 8,
+              "suffix": "%"
+            }
+          ]
+        },
+        {
+          "uid": "it_tu2tg1yp",
+          "id": "helm_0",
+          "qty": 1,
+          "plus": 3,
+          "bonuses": [
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 11,
+              "suffix": "%"
+            },
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 8,
+              "suffix": "%"
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 9,
+              "suffix": "%"
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 250,
+              "suffix": ""
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 17,
+              "suffix": ""
+            }
+          ]
+        },
+        {
+          "uid": "it_8295hd7z",
+          "id": "necklace_1",
+          "qty": 1,
+          "plus": 6,
+          "bonuses": [
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 267,
+              "suffix": ""
+            },
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 12,
+              "suffix": "%"
+            },
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 9,
+              "suffix": "%"
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 20,
+              "suffix": ""
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 18,
+              "suffix": "%"
+            }
+          ]
+        },
+        {
+          "uid": "it_alg05lct",
+          "id": "poison_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_vpoheqnl",
+          "id": "kanli_kilic",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_u4gne0fo",
+          "id": "beyaz_altin_kupe",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_lyacsn4j",
+          "id": "ejderha_plaka",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_4o2sb9so",
+          "id": "runik_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_8oxdokvh",
+          "id": "titan_kalkan",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_188pvi72",
+          "id": "ruh_kristali_kolye",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_ol12xyuw",
+          "id": "altin_kolye",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_kyktmzlp",
+          "id": "altin_tas",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_8nl2q6li",
+          "id": "bear_gall",
+          "qty": 84,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_xzqsyg80",
+          "id": "gumus_kupe",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_jgcm2dkl",
+          "id": "hayalet_maske",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_oyclrsi3",
+          "id": "void_helm",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_n3sfo05m",
+          "id": "void_helm",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_kp4na2s7",
+          "id": "void_shield",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_g76sf742",
+          "id": "armor_4",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_fnp337ly",
+          "id": "armor_4",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_ou4mt8jb",
+          "id": "void_blade",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_qglvjk5u",
+          "id": "void_blade",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_k1nx2axp",
+          "id": "cennetin_gozu_bilezik",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_g7vqoyg5",
+          "id": "ejderha_tanrisi",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_7gt96vg3",
+          "id": "shield_1",
+          "qty": 1,
+          "plus": 9,
+          "bonuses": [
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 7,
+              "suffix": ""
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 323,
+              "suffix": ""
+            }
+          ]
+        },
+        {
+          "uid": "it_dszvr8qq",
+          "id": "titan_kalkan",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_0u7n75wf",
+          "id": "ruh_kristali_bilezik",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_g6rpllmt",
+          "id": "runik_sword",
+          "qty": 1,
+          "plus": 8,
+          "bonuses": [
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 10,
+              "suffix": ""
+            },
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 9,
+              "suffix": "%"
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 19,
+              "suffix": "%"
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 200,
+              "suffix": ""
+            },
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 11,
+              "suffix": "%"
+            }
+          ]
+        },
+        {
+          "uid": "it_647vlbhp",
+          "id": "magic_metal",
+          "qty": 76,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_mhbkmyrb",
+          "id": "ice_crystal",
+          "qty": 110,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_5i634kn0",
+          "id": "soul_stone",
+          "qty": 3,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_otnm4k0w",
+          "id": "wolf_claw",
+          "qty": 78,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_xhguwcev",
+          "id": "shield_1",
+          "qty": 1,
+          "plus": 5,
+          "bonuses": [
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 14,
+              "suffix": "%"
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 354,
+              "suffix": ""
+            },
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 12,
+              "suffix": "%"
+            },
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 6,
+              "suffix": "%"
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 7,
+              "suffix": ""
+            }
+          ]
+        },
+        {
+          "uid": "it_d22acazn",
+          "id": "aslan_agzi",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_q3v9v4sx",
+          "id": "armor_4",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_v8zvjyw2",
+          "id": "void_armor",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_0gikkjhg",
+          "id": "ruh_kristali_kolye",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_tba5fh32",
+          "id": "runik_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_roc5x5dd",
+          "id": "triton_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_ogrc9k9s",
+          "id": "ruh_kristali_kolye",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_y1fwrwyg",
+          "id": "runik_sword",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_zbhvd1r3",
+          "id": "altin_tas",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_j3uvp9eo",
+          "id": "titan_kalkan",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_pbt0unnb",
+          "id": "altin_tas",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_5xn7i7a5",
+          "id": "altin_tas",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_j8x3xjm8",
+          "id": "beyaz_altin_bilezik",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_0rgbzy85",
+          "id": "yakut_kupe",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_hy98kvb0",
+          "id": "void_blade",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_xt4aj56v",
+          "id": "void_blade",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_j803cjln",
+          "id": "kanli_kilic",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_a90xulbx",
+          "id": "titan_kalkan",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_2bunjq58",
+          "id": "void_blade",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        }
+      ],
+      "questIdx": 1,
+      "questProgress": 1,
+      "questCompletedAll": false,
+      "pvp": false,
+      "skillLevels": [
+        7,
+        9,
+        9,
+        9,
+        9
+      ]
+    },
+    "lockedEmpire": "jinno"
+  },
+  "yarraminbashi": {
+    "username": "yarraminbashi",
+    "salt": "af9faaf0057bccdab1f202a771a3c203",
+    "hash": "SjA5MEFo78sDHaRFzulO20S2HM42T7j+wY7xWIBPBFE=",
+    "createdAt": 1798387286.37966,
+    "lockedEmpire": "shinsoo",
+    "character": {
+      "id": "p4",
+      "account": "yarraminbashi",
+      "name": "yarraminbashi",
+      "cls": "warrior",
+      "empire": "shinsoo",
+      "level": 157,
+      "x": 7.9,
+      "z": -7.31,
+      "rot": 3.14,
+      "hp": 135240,
+      "maxHp": 135240,
+      "mp": 3638,
+      "maxMp": 3638,
+      "weaponPlus": 3,
+      "mounted": false,
+      "anim": "idle",
+      "aura": null,
+      "pvp": false,
+      "exp": 51094388618789590000,
+      "yang": 5000000,
+      "statPoints": 0,
+      "stats": {
+        "vit": 300,
+        "int": 4,
+        "str": 251,
+        "dex": 75
+      },
+      "equip": {
+        "weapon": {
+          "uid": "it_cr5ov9h8",
+          "id": "void_blade",
+          "qty": 1,
+          "plus": 3,
+          "bonuses": [
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 12,
+              "suffix": "%"
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 445,
+              "suffix": ""
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 14,
+              "suffix": ""
+            },
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 9,
+              "suffix": "%"
+            },
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 11,
+              "suffix": "%"
+            }
+          ]
+        },
+        "armor": {
+          "uid": "it_27h75tko",
+          "id": "armor_4",
+          "qty": 1,
+          "plus": 9,
+          "bonuses": [
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 24,
+              "suffix": ""
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 15,
+              "suffix": "%"
+            },
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 14,
+              "suffix": "%"
+            },
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 4,
+              "suffix": "%"
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 398,
+              "suffix": ""
+            }
+          ]
+        },
+        "helm": {
+          "uid": "it_br1dmxpe",
+          "id": "void_helm",
+          "qty": 1,
+          "plus": 3,
+          "bonuses": [
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 8,
+              "suffix": "%"
+            },
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 13,
+              "suffix": "%"
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 13,
+              "suffix": "%"
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 228,
+              "suffix": ""
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 11,
+              "suffix": ""
+            }
+          ]
+        },
+        "shield": {
+          "uid": "it_ngjorkov",
+          "id": "void_shield",
+          "qty": 1,
+          "plus": 3,
+          "bonuses": [
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 13,
+              "suffix": "%"
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 303,
+              "suffix": ""
+            },
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 9,
+              "suffix": "%"
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 19,
+              "suffix": ""
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 10,
+              "suffix": "%"
+            }
+          ]
+        },
+        "necklace": {
+          "uid": "it_f6robvlj",
+          "id": "ruh_kristali_kolye",
+          "qty": 1,
+          "plus": 4,
+          "bonuses": [
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 350,
+              "suffix": ""
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 15,
+              "suffix": ""
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 7,
+              "suffix": "%"
+            },
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 13,
+              "suffix": "%"
+            },
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 9,
+              "suffix": "%"
+            }
+          ]
+        },
+        "earring": {
+          "uid": "it_s30pbs7g",
+          "id": "earring_1",
+          "qty": 1,
+          "plus": 4,
+          "bonuses": [
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 21,
+              "suffix": ""
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 91,
+              "suffix": ""
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 8,
+              "suffix": "%"
+            },
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 12,
+              "suffix": "%"
+            },
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 7,
+              "suffix": "%"
+            }
+          ]
+        },
+        "bracelet": {
+          "uid": "it_lambv99g",
+          "id": "gumus_bilezik",
+          "qty": 1,
+          "plus": 3,
+          "bonuses": [
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 5,
+              "suffix": "%"
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 8,
+              "suffix": "%"
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 12,
+              "suffix": ""
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 333,
+              "suffix": ""
+            },
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 11,
+              "suffix": "%"
+            }
+          ]
+        },
+        "boots": {
+          "uid": "it_03u1ator",
+          "id": "ates_kusu_cizme",
+          "qty": 1,
+          "plus": 3,
+          "bonuses": [
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 135,
+              "suffix": ""
+            },
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 12,
+              "suffix": "%"
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 19,
+              "suffix": ""
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 15,
+              "suffix": "%"
+            },
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 6,
+              "suffix": "%"
+            }
+          ]
+        }
+      },
+      "inventory": [
+        {
+          "uid": "it_wxe3q0hy",
+          "id": "blue_pot_l",
+          "qty": 11,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_4595gzzn",
+          "id": "blessing_scroll",
+          "qty": 136,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_k9y50pdk",
+          "id": "enchant_scroll",
+          "qty": 137,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_w6k8qego",
+          "id": "ice_crystal",
+          "qty": 4,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_q740w6y8",
+          "id": "yari_insan",
+          "qty": 1,
+          "plus": 3,
+          "bonuses": [
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 6,
+              "suffix": "%"
+            },
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 12,
+              "suffix": "%"
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 10,
+              "suffix": ""
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 18,
+              "suffix": "%"
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 447,
+              "suffix": ""
+            }
+          ]
+        },
+        {
+          "uid": "it_0y6ycsig",
+          "id": "bravery_cape",
+          "qty": 159,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_k6w9ictp",
+          "id": "red_pot_l",
+          "qty": 4,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_cppms7ao",
+          "id": "armor_3",
+          "qty": 1,
+          "plus": 4,
+          "bonuses": [
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 11,
+              "suffix": ""
+            },
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 8,
+              "suffix": "%"
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 7,
+              "suffix": "%"
+            },
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 12,
+              "suffix": "%"
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 136,
+              "suffix": ""
+            }
+          ]
+        },
+        {
+          "uid": "it_7blqm7fs",
+          "id": "orc_tooth",
+          "qty": 3,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_mdlfodfh",
+          "id": "bear_gall",
+          "qty": 18,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_k9wsr8j4",
+          "id": "runik_sword",
+          "qty": 1,
+          "plus": 4,
+          "bonuses": [
+            {
+              "stat": "crit",
+              "label": "Kritik Vuruş Şansı",
+              "value": 11,
+              "suffix": "%"
+            },
+            {
+              "stat": "mobDmg",
+              "label": "Canavarlara Güçlü",
+              "value": 6,
+              "suffix": "%"
+            },
+            {
+              "stat": "hp",
+              "label": "Max HP",
+              "value": 321,
+              "suffix": ""
+            },
+            {
+              "stat": "def",
+              "label": "Savunma",
+              "value": 20,
+              "suffix": ""
+            },
+            {
+              "stat": "lifesteal",
+              "label": "HP Absorbe",
+              "value": 9,
+              "suffix": "%"
+            }
+          ]
+        },
+        {
+          "uid": "it_ptugfytu",
+          "id": "red_pot_m",
+          "qty": 4,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_kakwdkxl",
+          "id": "magic_metal",
+          "qty": 7,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_0kugshwb",
+          "id": "cennetin_gozu_kupe",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_7ggkz7qb",
+          "id": "yakut_kupe",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_llbu33kd",
+          "id": "void_shield",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_gormrhhj",
+          "id": "void_blade",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        },
+        {
+          "uid": "it_h8eeo2jj",
+          "id": "soul_stone",
+          "qty": 1,
+          "plus": 0,
+          "bonuses": []
+        }
+      ],
+      "questIdx": 9,
+      "questProgress": 0,
+      "questCompletedAll": true,
+      "skillLevels": [
+        3,
+        5,
+        3,
+        3,
+        5
+      ]
+    }
+  }
+}
