@@ -81,109 +81,109 @@ MOB_TEMPLATES = {
     "dog": {
         "name": "Yabani Köpek", "level": 1, "maxHp": 340, "atk": 28, "def": 6,
         "speed": 5.6, "aggro": 13.0, "attackRange": 2.4, "attackCd": 1.25,
-        "exp": 48, "yangMin": 30, "yangMax": 70, "radius": 0.9, "isBoss": False,
+        "yangMin": 30, "yangMax": 70, "radius": 0.9, "isBoss": False,
         "drops": [("red_pot_s", 0.16), ("wolf_claw", 0.12), ("sword_0", 0.05), ("armor_0", 0.04)]
     },
     "wolf": {
         "name": "Aç Alfa Kurt", "level": 3, "maxHp": 640, "atk": 46, "def": 12,
         "speed": 6.4, "aggro": 15.0, "attackRange": 2.5, "attackCd": 1.15,
-        "exp": 90, "yangMin": 60, "yangMax": 125, "radius": 1.0, "isBoss": False,
+        "yangMin": 60, "yangMax": 125, "radius": 1.0, "isBoss": False,
         "drops": [("red_pot_s", 0.18), ("blue_pot_s", 0.14), ("wolf_claw", 0.18), ("dagger_0", 0.05), ("helm_0", 0.05)]
     },
     "boar": {
         "name": "Yaban Domuzu", "level": 5, "maxHp": 1080, "atk": 68, "def": 18,
         "speed": 5.9, "aggro": 15.0, "attackRange": 2.7, "attackCd": 1.3,
-        "exp": 150, "yangMin": 100, "yangMax": 200, "radius": 1.15, "isBoss": False,
+        "yangMin": 100, "yangMax": 200, "radius": 1.15, "isBoss": False,
         "drops": [("red_pot_m", 0.18), ("bear_gall", 0.15), ("sura_blade_0", 0.06), ("shield_0", 0.06)]
     },
     "tiger": {
         "name": "Kaplan", "level": 6, "maxHp": 1420, "atk": 84, "def": 22,
         "speed": 6.8, "aggro": 16.0, "attackRange": 2.8, "attackCd": 1.1,
-        "exp": 210, "yangMin": 140, "yangMax": 270, "radius": 1.25, "isBoss": False,
+        "yangMin": 140, "yangMax": 270, "radius": 1.25, "isBoss": False,
         "drops": [("red_pot_m", 0.20), ("wolf_claw", 0.22), ("moon_sword", 0.06), ("armor_1", 0.05)]
     },
     "white_tiger": {
         "name": "Beyaz Kaplan", "level": 9, "maxHp": 2350, "atk": 118, "def": 32,
         "speed": 7.1, "aggro": 17.5, "attackRange": 3.0, "attackCd": 1.05,
-        "exp": 340, "yangMin": 230, "yangMax": 440, "radius": 1.35, "isBoss": False,
+        "yangMin": 230, "yangMax": 440, "radius": 1.35, "isBoss": False,
         "drops": [("red_pot_l", 0.18), ("bear_gall", 0.22), ("moon_sword", 0.09), ("blessing_scroll", 0.08)]
     },
     "bear": {
         "name": "Siyah Ayı", "level": 8, "maxHp": 1850, "atk": 102, "def": 28,
         "speed": 5.4, "aggro": 16.0, "attackRange": 3.0, "attackCd": 1.35,
-        "exp": 265, "yangMin": 185, "yangMax": 350, "radius": 1.35, "isBoss": False,
+        "yangMin": 185, "yangMax": 350, "radius": 1.35, "isBoss": False,
         "drops": [("red_pot_m", 0.20), ("blue_pot_m", 0.16), ("bear_gall", 0.22), ("fan_0", 0.07), ("armor_1", 0.06), ("blessing_scroll", 0.05)]
     },
     "savage": {
         "name": "Vahşi Piyade", "level": 11, "maxHp": 2950, "atk": 142, "def": 38,
         "speed": 6.2, "aggro": 17.0, "attackRange": 2.9, "attackCd": 1.15,
-        "exp": 420, "yangMin": 295, "yangMax": 530, "radius": 1.15, "isBoss": False,
+        "yangMin": 295, "yangMax": 530, "radius": 1.15, "isBoss": False,
         "drops": [("red_pot_l", 0.18), ("blue_pot_m", 0.16), ("moon_sword", 0.07), ("blessing_scroll", 0.06), ("enchant_scroll", 0.06)]
     },
     "orc": {
         "name": "Siyah Ork", "level": 15, "maxHp": 5200, "atk": 205, "def": 54,
         "speed": 5.8, "aggro": 18.0, "attackRange": 3.3, "attackCd": 1.35,
-        "exp": 760, "yangMin": 520, "yangMax": 920, "radius": 1.45, "isBoss": False,
+        "yangMin": 520, "yangMax": 920, "radius": 1.45, "isBoss": False,
         "drops": [("red_pot_l", 0.20), ("blue_pot_l", 0.18), ("orc_tooth", 0.24), ("moon_sword", 0.08), ("armor_2", 0.06), ("blessing_scroll", 0.08)]
     },
     "orc_mage": {
         "name": "Ork Büyücüsü", "level": 17, "maxHp": 4400, "atk": 248, "def": 42,
         "speed": 5.3, "aggro": 20.0, "attackRange": 10.5, "attackCd": 1.8,
-        "exp": 890, "yangMin": 620, "yangMax": 1080, "radius": 1.25, "isBoss": False,
+        "yangMin": 620, "yangMax": 1080, "radius": 1.25, "isBoss": False,
         "drops": [("blue_pot_l", 0.22), ("orc_tooth", 0.22), ("enchant_scroll", 0.08), ("necklace_1", 0.07), ("earring_1", 0.07)]
     },
     "dark_knight": {
         "name": "Karanlık Şövalye", "level": 22, "maxHp": 9200, "atk": 325, "def": 74,
         "speed": 6.4, "aggro": 20.0, "attackRange": 3.5, "attackCd": 1.2,
-        "exp": 1550, "yangMin": 1100, "yangMax": 1950, "radius": 1.5, "isBoss": False,
+        "yangMin": 1100, "yangMax": 1950, "radius": 1.5, "isBoss": False,
         "drops": [("red_pot_l", 0.22), ("dragon_blade", 0.06), ("armor_2", 0.08), ("blessing_scroll", 0.12), ("enchant_scroll", 0.12)]
     },
     "lykos": {
         "name": "Lykos (Alfa Lideri)", "level": 10, "maxHp": 9800, "atk": 185, "def": 42,
         "speed": 6.8, "aggro": 20.0, "attackRange": 3.6, "attackCd": 1.35,
-        "exp": 1850, "yangMin": 1600, "yangMax": 2800, "radius": 1.9, "isBoss": True,
+        "yangMin": 1600, "yangMax": 2800, "radius": 1.9, "isBoss": True,
         "maxStagger": 130,
         "drops": [("moon_sword", 0.45), ("blessing_scroll", 0.55), ("enchant_scroll", 0.40), ("armor_1", 0.35)]
     },
     "orc_chief": {
         "name": "Ork Reisi (Bölge Bossu)", "level": 20, "maxHp": 26500, "atk": 320, "def": 72,
         "speed": 6.0, "aggro": 24.0, "attackRange": 4.4, "attackCd": 1.5,
-        "exp": 5800, "yangMin": 5500, "yangMax": 9500, "radius": 2.5, "isBoss": True,
+        "yangMin": 5500, "yangMax": 9500, "radius": 2.5, "isBoss": True,
         "maxStagger": 220,
         "drops": [("dragon_blade", 0.55), ("armor_2", 0.50), ("blessing_scroll", 0.80), ("enchant_scroll", 0.65)]
     },
     "flame_king": {
         "name": "Alev Kralı (World Boss)", "level": 26, "maxHp": 58000, "atk": 460, "def": 96,
         "speed": 6.2, "aggro": 26.0, "attackRange": 4.8, "attackCd": 1.45,
-        "exp": 14000, "yangMin": 15000, "yangMax": 25000, "radius": 2.9, "isBoss": True,
+        "yangMin": 15000, "yangMax": 25000, "radius": 2.9, "isBoss": True,
         "maxStagger": 320,
         "drops": [("dragon_blade", 0.85), ("armor_2", 0.80), ("blessing_scroll", 1.0), ("enchant_scroll", 0.90)]
     },
     "metin_sorrow": {
         "name": "Üzüntü Metini", "level": 5, "maxHp": 4200, "atk": 0, "def": 16,
         "speed": 0.0, "aggro": 0.0, "attackRange": 0.0, "attackCd": 99.0,
-        "exp": 720, "yangMin": 750, "yangMax": 1400, "radius": 2.3, "isMetin": True,
+        "yangMin": 750, "yangMax": 1400, "radius": 2.3, "isMetin": True,
         "waveMob": "wolf", "waveCount": 3, "maxStagger": 120,
         "drops": [("blessing_scroll", 0.35), ("enchant_scroll", 0.28), ("moon_sword", 0.22), ("red_pot_m", 0.45)]
     },
     "metin_combat": {
         "name": "Dövüş Metini", "level": 10, "maxHp": 9600, "atk": 0, "def": 28,
         "speed": 0.0, "aggro": 0.0, "attackRange": 0.0, "attackCd": 99.0,
-        "exp": 1750, "yangMin": 1800, "yangMax": 3200, "radius": 2.5, "isMetin": True,
+        "yangMin": 1800, "yangMax": 3200, "radius": 2.5, "isMetin": True,
         "waveMob": "bear", "waveCount": 4, "maxStagger": 160,
         "drops": [("blessing_scroll", 0.50), ("enchant_scroll", 0.40), ("moon_sword", 0.35), ("armor_1", 0.35)]
     },
     "metin_battle": {
         "name": "Savaş Metini", "level": 15, "maxHp": 18500, "atk": 0, "def": 44,
         "speed": 0.0, "aggro": 0.0, "attackRange": 0.0, "attackCd": 99.0,
-        "exp": 3400, "yangMin": 3600, "yangMax": 6200, "radius": 2.7, "isMetin": True,
+        "yangMin": 3600, "yangMax": 6200, "radius": 2.7, "isMetin": True,
         "waveMob": "orc", "waveCount": 4, "maxStagger": 200,
         "drops": [("blessing_scroll", 0.65), ("enchant_scroll", 0.55), ("dragon_blade", 0.30), ("armor_2", 0.35)]
     },
     "metin_shadow": {
         "name": "Karanlık Metini", "level": 22, "maxHp": 34000, "atk": 0, "def": 64,
         "speed": 0.0, "aggro": 0.0, "attackRange": 0.0, "attackCd": 99.0,
-        "exp": 7200, "yangMin": 7500, "yangMax": 13000, "radius": 2.9, "isMetin": True,
+        "yangMin": 7500, "yangMax": 13000, "radius": 2.9, "isMetin": True,
         "waveMob": "dark_knight", "waveCount": 4, "maxStagger": 260,
         "drops": [("blessing_scroll", 0.85), ("enchant_scroll", 0.75), ("poison_sword", 0.35), ("armor_2", 0.45)]
     },
@@ -191,26 +191,26 @@ MOB_TEMPLATES = {
     "white_wolf": {
         "name": "Buz Kurdu", "level": 28, "maxHp": 21500, "atk": 325, "def": 72,
         "speed": 7.6, "aggro": 22.0, "attackRange": 3.4, "attackCd": 1.35,
-        "exp": 4600, "yangMin": 2600, "yangMax": 4200, "radius": 1.9, "isMetin": False,
+        "yangMin": 2600, "yangMax": 4200, "radius": 1.9, "isMetin": False,
         "drops": [("ice_crystal", 0.32), ("red_pot_l", 0.35), ("poison_sword", 0.14), ("shield_1", 0.18)]
     },
     "polar_bear": {
         "name": "Buz Ayısı", "level": 30, "maxHp": 29500, "atk": 380, "def": 86,
         "speed": 6.4, "aggro": 21.0, "attackRange": 3.8, "attackCd": 1.65,
-        "exp": 6200, "yangMin": 3400, "yangMax": 5600, "radius": 2.3, "isMetin": False,
+        "yangMin": 3400, "yangMax": 5600, "radius": 2.3, "isMetin": False,
         "drops": [("ice_crystal", 0.42), ("blessing_scroll", 0.20), ("armor_3", 0.12), ("poison_sword", 0.18)]
     },
     "frost_fox": {
         "name": "Dokuz Kuyruk (Boss)", "level": 34, "maxHp": 88000, "atk": 520, "def": 108,
         "speed": 7.2, "aggro": 30.0, "attackRange": 5.0, "attackCd": 1.85,
-        "exp": 28000, "yangMin": 26000, "yangMax": 42000, "radius": 2.8, "isMetin": False,
+        "yangMin": 26000, "yangMax": 42000, "radius": 2.8, "isMetin": False,
         "isBoss": True, "maxStagger": 340,
         "drops": [("dragon_blade", 0.65), ("armor_3", 0.65), ("ice_crystal", 0.90), ("blessing_scroll", 0.90)]
     },
     "metin_death": {
         "name": "Ölüm Metini", "level": 30, "maxHp": 56000, "atk": 0, "def": 88,
         "speed": 0.0, "aggro": 0.0, "attackRange": 0.0, "attackCd": 99.0,
-        "exp": 12800, "yangMin": 14000, "yangMax": 22000, "radius": 3.0, "isMetin": True,
+        "yangMin": 14000, "yangMax": 22000, "radius": 3.0, "isMetin": True,
         "waveMob": "polar_bear", "waveCount": 4, "maxStagger": 320,
         "drops": [("ice_crystal", 0.85), ("blessing_scroll", 0.85), ("poison_sword", 0.45), ("armor_3", 0.35)]
     },
@@ -218,14 +218,14 @@ MOB_TEMPLATES = {
     "azrail": {
         "name": "Azrail • Ölüm Meleği", "level": 40, "maxHp": 165000, "atk": 740, "def": 135,
         "speed": 6.8, "aggro": 34.0, "attackRange": 5.8, "attackCd": 2.0,
-        "exp": 65000, "yangMin": 58000, "yangMax": 92000, "radius": 3.5, "isMetin": False,
+        "yangMin": 58000, "yangMax": 92000, "radius": 3.5, "isMetin": False,
         "isBoss": True, "maxStagger": 460,
         "drops": [("armor_4", 0.75), ("dragon_blade", 0.85), ("soul_stone", 1.0), ("blessing_scroll", 1.0)]
     },
     "metin_doom": {
         "name": "Kıyamet Metini", "level": 38, "maxHp": 85000, "atk": 0, "def": 112,
         "speed": 0.0, "aggro": 0.0, "attackRange": 0.0, "attackCd": 99.0,
-        "exp": 22000, "yangMin": 24000, "yangMax": 38000, "radius": 3.2, "isMetin": True,
+        "yangMin": 24000, "yangMax": 38000, "radius": 3.2, "isMetin": True,
         "waveMob": "dark_knight", "waveCount": 5, "maxStagger": 380,
         "drops": [("soul_stone", 0.90), ("dragon_blade", 0.50), ("armor_4", 0.35), ("enchant_scroll", 0.90)]
     },
@@ -233,21 +233,21 @@ MOB_TEMPLATES = {
     "yellow_tiger": {
         "name": "Sarı Kaplan Hayaleti (Boss)", "level": 43, "maxHp": 265000, "atk": 1020, "def": 160,
         "speed": 8.6, "aggro": 34.0, "attackRange": 5.4, "attackCd": 1.65,
-        "exp": 88000, "yangMin": 75000, "yangMax": 120000, "radius": 3.2, "isMetin": False,
+        "yangMin": 75000, "yangMax": 120000, "radius": 3.2, "isMetin": False,
         "isBoss": True, "maxStagger": 480,
         "drops": [("dragon_blade", 0.90), ("armor_4", 0.80), ("soul_stone", 1.0), ("blessing_scroll", 1.0)]
     },
     "desert_tortoise": {
         "name": "Dev Çöl Kaplumbağası (Boss)", "level": 45, "maxHp": 340000, "atk": 1150, "def": 195,
         "speed": 5.6, "aggro": 36.0, "attackRange": 6.2, "attackCd": 2.15,
-        "exp": 110000, "yangMin": 95000, "yangMax": 155000, "radius": 4.2, "isMetin": False,
+        "yangMin": 95000, "yangMax": 155000, "radius": 4.2, "isMetin": False,
         "isBoss": True, "maxStagger": 560,
         "drops": [("dragon_blade", 1.0), ("armor_4", 0.90), ("soul_stone", 1.0), ("blessing_scroll", 1.0), ("enchant_scroll", 1.0)]
     },
     "blue_dragon": {
         "name": "Beran-Setaou • Mavi Ejderha (Lv.50)", "level": 50, "maxHp": 520000, "atk": 1480, "def": 230,
         "speed": 7.6, "aggro": 40.0, "attackRange": 7.0, "attackCd": 1.95,
-        "exp": 185000, "yangMin": 160000, "yangMax": 260000, "radius": 4.6, "isMetin": False,
+        "yangMin": 160000, "yangMax": 260000, "radius": 4.6, "isMetin": False,
         "isBoss": True, "maxStagger": 680,
         "drops": [("dragon_blade", 1.0), ("armor_4", 1.0), ("soul_stone", 1.0), ("blessing_scroll", 1.0), ("enchant_scroll", 1.0)]
     },
@@ -256,124 +256,124 @@ MOB_TEMPLATES = {
     "spider_guard": {
         "name": "Zehirli Pençe Örümceği", "level": 58, "maxHp": 68000, "atk": 620, "def": 145,
         "speed": 7.4, "aggro": 22.0, "attackRange": 3.8, "attackCd": 1.45,
-        "exp": 0, "yangMin": 12000, "yangMax": 20000, "radius": 2.1, "isMetin": False,
+        "yangMin": 12000, "yangMax": 20000, "radius": 2.1, "isMetin": False,
         "drops": [("muharebe", 0.14), ("partizan", 0.14), ("blessing_scroll", 0.25)]
     },
     "red_dryad": {
         "name": "Kızıl Hayalet Ağacı", "level": 66, "maxHp": 96000, "atk": 760, "def": 175,
         "speed": 6.4, "aggro": 22.0, "attackRange": 4.2, "attackCd": 1.55,
-        "exp": 0, "yangMin": 16000, "yangMax": 28000, "radius": 2.4, "isMetin": False,
+        "yangMin": 16000, "yangMax": 28000, "radius": 2.4, "isMetin": False,
         "drops": [("armor_2", 0.18), ("muharebe", 0.18), ("enchant_scroll", 0.25)]
     },
     "metin_jeon": {
         "name": "Jeon-Un Metini", "level": 70, "maxHp": 210000, "atk": 0, "def": 180,
         "speed": 0.0, "aggro": 0.0, "attackRange": 0.0, "attackCd": 99.0,
-        "exp": 0, "yangMin": 45000, "yangMax": 75000, "radius": 3.4, "isMetin": True,
+        "yangMin": 45000, "yangMax": 75000, "radius": 3.4, "isMetin": True,
         "waveMob": "red_dryad", "waveCount": 4, "maxStagger": 450,
         "drops": [("muharebe", 0.45), ("partizan", 0.45), ("soul_stone", 0.85), ("blessing_scroll", 0.90)]
     },
     "baroness": {
         "name": "Örümcek Barones (Lv.75 Boss)", "level": 75, "maxHp": 720000, "atk": 1680, "def": 260,
         "speed": 7.6, "aggro": 36.0, "attackRange": 6.2, "attackCd": 1.85,
-        "exp": 0, "yangMin": 220000, "yangMax": 360000, "radius": 3.8, "isMetin": False,
+        "yangMin": 220000, "yangMax": 360000, "radius": 3.8, "isMetin": False,
         "isBoss": True, "maxStagger": 720,
         "drops": [("yari_insan", 0.85), ("titan_kalkan", 0.75), ("soul_stone", 1.0)]
     },
     "setaou_soldier": {
         "name": "Setaou Savaşçısı", "level": 84, "maxHp": 165000, "atk": 980, "def": 225,
         "speed": 7.8, "aggro": 24.0, "attackRange": 4.2, "attackCd": 1.4,
-        "exp": 0, "yangMin": 26000, "yangMax": 42000, "radius": 2.1, "isMetin": False,
+        "yangMin": 26000, "yangMax": 42000, "radius": 2.1, "isMetin": False,
         "drops": [("poison_sword", 0.22), ("triton_sword", 0.14), ("blessing_scroll", 0.30)]
     },
     "setaou_mage": {
         "name": "Setaou Mistik", "level": 92, "maxHp": 195000, "atk": 1180, "def": 240,
         "speed": 7.2, "aggro": 26.0, "attackRange": 6.5, "attackCd": 1.55,
-        "exp": 0, "yangMin": 32000, "yangMax": 52000, "radius": 2.0, "isMetin": False,
+        "yangMin": 32000, "yangMax": 52000, "radius": 2.0, "isMetin": False,
         "drops": [("triton_sword", 0.18), ("ruh_kristali_kolye", 0.18), ("enchant_scroll", 0.32)]
     },
     "metin_exile": {
         "name": "Sürgün Metini", "level": 95, "maxHp": 380000, "atk": 0, "def": 250,
         "speed": 0.0, "aggro": 0.0, "attackRange": 0.0, "attackCd": 99.0,
-        "exp": 0, "yangMin": 80000, "yangMax": 130000, "radius": 3.5, "isMetin": True,
+        "yangMin": 80000, "yangMax": 130000, "radius": 3.5, "isMetin": True,
         "waveMob": "setaou_soldier", "waveCount": 4, "maxStagger": 520,
         "drops": [("triton_sword", 0.45), ("armor_3", 0.55), ("soul_stone", 0.90)]
     },
     "general_yonghan": {
         "name": "General Yonghan (Lv.105 Boss)", "level": 105, "maxHp": 1250000, "atk": 2250, "def": 340,
         "speed": 8.0, "aggro": 38.0, "attackRange": 6.0, "attackCd": 1.75,
-        "exp": 0, "yangMin": 380000, "yangMax": 600000, "radius": 3.4, "isMetin": False,
+        "yangMin": 380000, "yangMax": 600000, "radius": 3.4, "isMetin": False,
         "isBoss": True, "maxStagger": 820,
         "drops": [("triton_sword", 0.95), ("runik_sword", 0.65), ("kirin_ayakkabi", 0.80)]
     },
     "lava_golem": {
         "name": "Lav Golemi", "level": 118, "maxHp": 320000, "atk": 1520, "def": 310,
         "speed": 6.6, "aggro": 25.0, "attackRange": 4.6, "attackCd": 1.65,
-        "exp": 0, "yangMin": 52000, "yangMax": 84000, "radius": 2.5, "isMetin": False,
+        "yangMin": 52000, "yangMax": 84000, "radius": 2.5, "isMetin": False,
         "drops": [("runik_sword", 0.16), ("ates_kusu_cizme", 0.18), ("soul_stone", 0.35)]
     },
     "frost_lord": {
         "name": "Nemere Buz Muhafızı", "level": 130, "maxHp": 420000, "atk": 1780, "def": 360,
         "speed": 7.0, "aggro": 26.0, "attackRange": 4.8, "attackCd": 1.6,
-        "exp": 0, "yangMin": 68000, "yangMax": 110000, "radius": 2.6, "isMetin": False,
+        "yangMin": 68000, "yangMax": 110000, "radius": 2.6, "isMetin": False,
         "drops": [("runik_sword", 0.22), ("titan_kalkan", 0.25), ("blessing_scroll", 0.40)]
     },
     "metin_ember": {
         "name": "Alev Kalesi Metini", "level": 132, "maxHp": 680000, "atk": 0, "def": 350,
         "speed": 0.0, "aggro": 0.0, "attackRange": 0.0, "attackCd": 99.0,
-        "exp": 0, "yangMin": 140000, "yangMax": 220000, "radius": 3.6, "isMetin": True,
+        "yangMin": 140000, "yangMax": 220000, "radius": 3.6, "isMetin": True,
         "waveMob": "lava_golem", "waveCount": 4, "maxStagger": 640,
         "drops": [("runik_sword", 0.55), ("armor_4", 0.65), ("soul_stone", 1.0)]
     },
     "razador": {
         "name": "Razadör • Kırmızı Ejderha (Lv.140 Boss)", "level": 140, "maxHp": 2150000, "atk": 3100, "def": 460,
         "speed": 7.8, "aggro": 40.0, "attackRange": 6.8, "attackCd": 1.8,
-        "exp": 0, "yangMin": 650000, "yangMax": 980000, "radius": 4.0, "isMetin": False,
+        "yangMin": 650000, "yangMax": 980000, "radius": 4.0, "isMetin": False,
         "isBoss": True, "maxStagger": 960,
         "drops": [("runik_sword", 1.0), ("armor_4", 1.0), ("yakut_kupe", 0.90), ("ruh_kristali_bilezik", 0.90)]
     },
     "en_tai_warrior": {
         "name": "En-Tai Savaşçısı", "level": 152, "maxHp": 640000, "atk": 2280, "def": 430,
         "speed": 7.6, "aggro": 26.0, "attackRange": 4.6, "attackCd": 1.45,
-        "exp": 0, "yangMin": 95000, "yangMax": 155000, "radius": 2.3, "isMetin": False,
+        "yangMin": 95000, "yangMax": 155000, "radius": 2.3, "isMetin": False,
         "drops": [("runik_sword", 0.28), ("usta_savasci_kask", 0.25), ("soul_stone", 0.45)]
     },
     "en_tai_destroyer": {
         "name": "En-Tai Yokedicisi", "level": 165, "maxHp": 850000, "atk": 2680, "def": 490,
         "speed": 7.2, "aggro": 28.0, "attackRange": 5.0, "attackCd": 1.55,
-        "exp": 0, "yangMin": 125000, "yangMax": 195000, "radius": 2.6, "isMetin": False,
+        "yangMin": 125000, "yangMax": 195000, "radius": 2.6, "isMetin": False,
         "drops": [("runik_sword", 0.35), ("titan_kalkan", 0.35), ("enchant_scroll", 0.45)]
     },
     "metin_forest": {
         "name": "Büyülü Orman Metini", "level": 168, "maxHp": 1250000, "atk": 0, "def": 480,
         "speed": 0.0, "aggro": 0.0, "attackRange": 0.0, "attackCd": 99.0,
-        "exp": 0, "yangMin": 260000, "yangMax": 400000, "radius": 3.8, "isMetin": True,
+        "yangMin": 260000, "yangMax": 400000, "radius": 3.8, "isMetin": True,
         "waveMob": "en_tai_warrior", "waveCount": 4, "maxStagger": 780,
         "drops": [("runik_sword", 0.70), ("armor_4", 0.80), ("soul_stone", 1.0)]
     },
     "jotun_thrym": {
         "name": "Jotun Thrym • Devler Kralı (Lv.175 Boss)", "level": 175, "maxHp": 3600000, "atk": 4200, "def": 590,
         "speed": 7.4, "aggro": 42.0, "attackRange": 7.2, "attackCd": 1.85,
-        "exp": 0, "yangMin": 1100000, "yangMax": 1650000, "radius": 4.2, "isMetin": False,
+        "yangMin": 1100000, "yangMax": 1650000, "radius": 4.2, "isMetin": False,
         "isBoss": True, "maxStagger": 1150,
         "drops": [("runik_sword", 1.0), ("armor_4", 1.0), ("titan_kalkan", 1.0), ("ates_kusu_cizme", 1.0)]
     },
     "abyss_knight": {
         "name": "Uçurum Şövalyesi", "level": 185, "maxHp": 1350000, "atk": 3400, "def": 620,
         "speed": 8.0, "aggro": 28.0, "attackRange": 5.0, "attackCd": 1.45,
-        "exp": 0, "yangMin": 195000, "yangMax": 310000, "radius": 2.4, "isMetin": False,
+        "yangMin": 195000, "yangMax": 310000, "radius": 2.4, "isMetin": False,
         "drops": [("runik_sword", 0.45), ("ruh_kristali_kolye", 0.40), ("soul_stone", 0.65)]
     },
     "metin_chaos": {
         "name": "Kaos Metini", "level": 192, "maxHp": 2100000, "atk": 0, "def": 640,
         "speed": 0.0, "aggro": 0.0, "attackRange": 0.0, "attackCd": 99.0,
-        "exp": 0, "yangMin": 450000, "yangMax": 720000, "radius": 4.0, "isMetin": True,
+        "yangMin": 450000, "yangMax": 720000, "radius": 4.0, "isMetin": True,
         "waveMob": "abyss_knight", "waveCount": 4, "maxStagger": 920,
         "drops": [("runik_sword", 0.85), ("armor_4", 0.90), ("soul_stone", 1.0)]
     },
     "alastor": {
         "name": "Alastor • Beyaz Ejderha (Lv.200 World Boss)", "level": 200, "maxHp": 6500000, "atk": 5800, "def": 780,
         "speed": 8.2, "aggro": 45.0, "attackRange": 8.2, "attackCd": 1.85,
-        "exp": 0, "yangMin": 2500000, "yangMax": 4000000, "radius": 5.5, "isMetin": False,
+        "yangMin": 2500000, "yangMax": 4000000, "radius": 5.5, "isMetin": False,
         "isBoss": True, "maxStagger": 1500,
         "drops": [("runik_sword", 1.0), ("armor_4", 1.0), ("titan_kalkan", 1.0), ("yakut_kupe", 1.0), ("ruh_kristali_bilezik", 1.0)]
     },
@@ -382,35 +382,35 @@ MOB_TEMPLATES = {
     "metin_abyss": {
         "name": "Uçurum Metini (Lv.215)", "level": 215, "maxHp": 2800000, "atk": 0, "def": 680,
         "speed": 0.0, "aggro": 0.0, "attackRange": 0.0, "attackCd": 99.0,
-        "exp": 0, "yangMin": 620000, "yangMax": 980000, "radius": 4.0, "isMetin": True,
+        "yangMin": 620000, "yangMax": 980000, "radius": 4.0, "isMetin": True,
         "waveMob": "abyss_knight", "waveCount": 4, "maxStagger": 980,
         "drops": [("triton_sword", 0.55), ("runik_sword", 0.45), ("armor_4", 0.65), ("titan_kalkan", 0.55), ("soul_stone", 1.0), ("blessing_scroll", 0.90)]
     },
     "metin_void": {
         "name": "Hiçlik Metini (Lv.235)", "level": 235, "maxHp": 3600000, "atk": 0, "def": 740,
         "speed": 0.0, "aggro": 0.0, "attackRange": 0.0, "attackCd": 99.0,
-        "exp": 0, "yangMin": 820000, "yangMax": 1280000, "radius": 4.2, "isMetin": True,
+        "yangMin": 820000, "yangMax": 1280000, "radius": 4.2, "isMetin": True,
         "waveMob": "abyss_knight", "waveCount": 5, "maxStagger": 1100,
         "drops": [("triton_sword", 0.60), ("runik_sword", 0.55), ("armor_4", 0.70), ("yakut_kupe", 0.60), ("ruh_kristali_kolye", 0.60), ("soul_stone", 1.0)]
     },
     "metin_dragon": {
         "name": "Kadim Ejderha Metini (Lv.255)", "level": 255, "maxHp": 4600000, "atk": 0, "def": 810,
         "speed": 0.0, "aggro": 0.0, "attackRange": 0.0, "attackCd": 99.0,
-        "exp": 0, "yangMin": 1100000, "yangMax": 1750000, "radius": 4.4, "isMetin": True,
+        "yangMin": 1100000, "yangMax": 1750000, "radius": 4.4, "isMetin": True,
         "waveMob": "en_tai_destroyer", "waveCount": 5, "maxStagger": 1250,
         "drops": [("runik_sword", 0.65), ("triton_sword", 0.65), ("armor_4", 0.75), ("ruh_kristali_bilezik", 0.65), ("kirin_ayakkabi", 0.65), ("soul_stone", 1.0)]
     },
     "metin_titan": {
         "name": "Titan Metini (Lv.275)", "level": 275, "maxHp": 5800000, "atk": 0, "def": 890,
         "speed": 0.0, "aggro": 0.0, "attackRange": 0.0, "attackCd": 99.0,
-        "exp": 0, "yangMin": 1500000, "yangMax": 2350000, "radius": 4.6, "isMetin": True,
+        "yangMin": 1500000, "yangMax": 2350000, "radius": 4.6, "isMetin": True,
         "waveMob": "abyss_knight", "waveCount": 5, "maxStagger": 1400,
         "drops": [("runik_sword", 0.75), ("armor_4", 0.80), ("titan_kalkan", 0.75), ("ates_kusu_cizme", 0.70), ("usta_savasci_kask", 0.70), ("soul_stone", 1.0)]
     },
     "metin_eternal": {
         "name": "Sonsuzluk Metini (Lv.300)", "level": 300, "maxHp": 7500000, "atk": 0, "def": 980,
         "speed": 0.0, "aggro": 0.0, "attackRange": 0.0, "attackCd": 99.0,
-        "exp": 0, "yangMin": 2200000, "yangMax": 3600000, "radius": 4.8, "isMetin": True,
+        "yangMin": 2200000, "yangMax": 3600000, "radius": 4.8, "isMetin": True,
         "waveMob": "void_skeleton", "waveCount": 6, "maxStagger": 1650,
         "drops": [("runik_sword", 0.85), ("triton_sword", 0.85), ("armor_4", 0.90), ("titan_kalkan", 0.85), ("yakut_kupe", 0.80), ("ruh_kristali_bilezik", 0.80), ("ates_kusu_cizme", 0.80), ("soul_stone", 1.0)]
     },
@@ -419,54 +419,68 @@ MOB_TEMPLATES = {
     "void_skeleton": {
         "name": "Hiçlik İskelet Savaşçısı", "level": 210, "maxHp": 1850000, "atk": 3950, "def": 680,
         "speed": 7.8, "aggro": 26.0, "attackRange": 4.6, "attackCd": 1.45,
-        "exp": 0, "yangMin": 260000, "yangMax": 420000, "radius": 2.2, "isMetin": False,
+        "yangMin": 260000, "yangMax": 420000, "radius": 2.2, "isMetin": False,
         "drops": [("void_blade", 0.55), ("void_armor", 0.55), ("void_helm", 0.55), ("void_shield", 0.55), ("soul_stone", 1.0)]
     },
     "lich_mage": {
         "name": "Kadim İskelet Büyücüsü", "level": 228, "maxHp": 2150000, "atk": 4450, "def": 720,
         "speed": 7.2, "aggro": 28.0, "attackRange": 7.2, "attackCd": 1.55,
-        "exp": 0, "yangMin": 340000, "yangMax": 540000, "radius": 2.1, "isMetin": False,
+        "yangMin": 340000, "yangMax": 540000, "radius": 2.1, "isMetin": False,
         "drops": [("void_blade", 0.60), ("void_helm", 0.65), ("void_shield", 0.65), ("titan_necklace", 0.55), ("soul_stone", 1.0)]
     },
     "shadow_reaper": {
         "name": "Gölge İskelet Suikastçısı", "level": 245, "maxHp": 2650000, "atk": 5100, "def": 770,
         "speed": 8.6, "aggro": 28.0, "attackRange": 4.4, "attackCd": 1.25,
-        "exp": 0, "yangMin": 420000, "yangMax": 680000, "radius": 2.1, "isMetin": False,
+        "yangMin": 420000, "yangMax": 680000, "radius": 2.1, "isMetin": False,
         "drops": [("titan_greatsword", 0.55), ("titan_armor", 0.55), ("titan_necklace", 0.60), ("titan_earring", 0.60), ("soul_stone", 1.0)]
     },
     "titan_golem": {
         "name": "Antik Taş Titan Golemi", "level": 268, "maxHp": 4200000, "atk": 5900, "def": 920,
         "speed": 6.4, "aggro": 30.0, "attackRange": 5.6, "attackCd": 1.75,
-        "exp": 0, "yangMin": 650000, "yangMax": 1050000, "radius": 3.2, "isMetin": False,
+        "yangMin": 650000, "yangMax": 1050000, "radius": 3.2, "isMetin": False,
         "drops": [("titan_greatsword", 0.70), ("titan_armor", 0.70), ("titan_necklace", 0.65), ("titan_earring", 0.65), ("soul_stone", 1.0)]
     },
     "eternal_dragon": {
         "name": "Sonsuzluk Ejderhası (Lv.295 World Boss)", "level": 295, "maxHp": 9800000, "atk": 7600, "def": 1050,
         "speed": 8.2, "aggro": 45.0, "attackRange": 8.5, "attackCd": 1.85,
-        "exp": 0, "yangMin": 3800000, "yangMax": 6200000, "radius": 5.0, "isMetin": False,
+        "yangMin": 3800000, "yangMax": 6200000, "radius": 5.0, "isMetin": False,
         "isBoss": True, "maxStagger": 1800,
         "drops": [("eternal_blade", 1.0), ("eternal_armor", 1.0), ("eternal_bracelet", 1.0), ("eternal_boots", 1.0), ("titan_greatsword", 0.90)]
     },
     "lucifer": {
         "name": "😈 LUCIFER • Şeytan Lordu (Lv.300 World Boss)", "level": 300, "maxHp": 16000000, "atk": 9500, "def": 1200,
         "speed": 8.8, "aggro": 48.0, "attackRange": 7.8, "attackCd": 1.65,
-        "exp": 0, "yangMin": 9000000, "yangMax": 11500000, "radius": 5.2, "isMetin": False,
+        "yangMin": 9000000, "yangMax": 11500000, "radius": 5.2, "isMetin": False,
         "isBoss": True, "maxStagger": 2200,
         "drops": [("eternal_blade", 1.0), ("eternal_armor", 1.0), ("eternal_bracelet", 1.0), ("eternal_boots", 1.0), ("magic_metal", 1.0), ("soul_stone", 1.0)]
     }
 }
 
-# Scale EXP for all mobs to 10% (real Metin2 grind!) & add Warrior/Inner Item drops by level tier!
+
+def kill_exp(player_level, tpl):
+    """Award a share of the current level so rewards scale through level 300."""
+    gap = player_level - tpl["level"]
+    if gap >= 30:
+        return 0
+
+    # Match expForNextLevel in public/js/data.js. Keep existing saves compatible.
+    need = math.floor(120 * 1.30 ** max(0, player_level - 1) + 0.5)
+    # Start at 10 regular kills per level and gradually reach 25 at level 151.
+    kills = 10 + min(15, max(0, player_level - 1) // 10)
+    multiplier = 5 if tpl.get("isBoss") else 2.5 if tpl.get("isMetin") else 1
+    # Each attacker earns 5% extra per level above them, up to double XP.
+    if gap > 5:
+        multiplier *= (30 - gap) / 25
+    elif gap < 0:
+        multiplier *= 1 + min(-gap, 20) / 20
+    return math.ceil(need * multiplier / kills)
+
+
+# Adjust combat stats and add equipment drops by level tier.
 for _mtype, _tpl in MOB_TEMPLATES.items():
     _tpl["maxHp"] = max(10, int(_tpl["maxHp"] * 0.30))
     _tpl["atk"] = int(_tpl["atk"] * 4.32)
     _tpl["def"] = int(_tpl["def"] * 1.2)
-    _lvl = _tpl.get("level", 1)
-    if _tpl.get("exp", 0) == 0 or _lvl >= 50:
-        _base_need = 120.0 * (1.30 ** max(0, _lvl - 1))
-        _share = 0.85 if _tpl.get("isBoss") else (0.35 if _tpl.get("isMetin") else 0.14)
-        _tpl["exp"] = int(max(100, _base_need * _share))
-    _tpl["exp"] = max(1, int(_tpl["exp"] * 0.003))
     _drops = list(_tpl.get("drops", []))
     _existing_ids = {d[0] for d in _drops}
     _lvl = _tpl.get("level", 1)
@@ -1348,22 +1362,12 @@ class GameWorld:
         mob["respawnAt"] = time.time() + respawn_sec
 
         # Distribute EXP & quest credit to all attackers
-        # - NO EXP if attacker level > mob level
-        # - Cap EXP relative to attacker's own level so killing high-level mobs never jumps 20+ levels at once!
-        # - If mob is 20+ levels higher than attacker, apply 50% EXP nerf!
         mob_lvl = tpl.get("level", 1)
         for cid in list(mob["damageMap"].keys()):
             c = self.clients.get(cid)
             if c and not c.closed and c.player:
                 p_lvl = int(c.player.get("level", 1))
-                if p_lvl > mob_lvl:
-                    exp_gain = 0
-                else:
-                    p_need = 120.0 * (1.30 ** max(0, p_lvl - 1))
-                    max_share = 0.165 if mob["isBoss"] else (0.075 if mob["isMetin"] else 0.0363)
-                    exp_gain = min(max(1, int(tpl["exp"] * 0.165)), max(1, int(p_need * max_share)))
-                    if mob_lvl >= p_lvl + 20:
-                        exp_gain = max(1, int(exp_gain * 0.50))
+                exp_gain = kill_exp(p_lvl, tpl)
                 await c.send_json({
                     "t": "mob_killed_reward",
                     "mobType": mob["type"],
